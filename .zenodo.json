@@ -1,0 +1,37 @@
+{
+  "upload_type": "dataset",
+  "title": "関東大震災復興小学校（東京市・横浜市） / Reconstruction elementary schools after the 1923 Great Kanto Earthquake (Tokyo and Yokohama)",
+  "description": "<p>関東大震災からの復興で建設された東京市・横浜市の復興小学校（鉄筋コンクリート造の校舎）の位置を示したポイントデータです。</p><p>震災による被害を免れた小学校や、土地区画整理事業の区域外の小学校でも同様の方法で校舎が建設され、改築小学校と呼ばれました。これらと、同時期に改築された東京市立の中学校・高等女学校・図書館、横浜市で大正八年埋地大火の後に建設された小学校も収録しています。</p><p>東京市146件（改築を含む）、横浜市32件を収録し、当時の校名・所在地・隣接する復興小公園と、独自に調査した現在の所在地・施設名・校舎の現状・利用状況を属性に持ちます。</p><p>Point locations of the reinforced-concrete \"reconstruction schools\" built in Tokyo City and Yokohama City after the 1923 Great Kanto Earthquake, with historical and present-day attributes.</p><h4>出典資料 / Sources</h4><ul><li>東京市 編『東京市教育施設復興図集』</li><li>横浜市建築局学校建設課・横浜市教育委員会施設課 編『昭和を生きぬいた学舎 横浜震災復興小学校の記録』</li><li>参考：小林正泰『関東大震災と「復興小学校」 学校建築にみる新教育思想』勁草書房</li></ul>",
+  "creators": [
+    {
+      "name": "益邑, 明伸",
+      "affiliation": "東京都立大学"
+    },
+    {
+      "name": "木村, さつ紀"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "関東大震災",
+    "震災復興",
+    "復興小学校",
+    "学校",
+    "東京",
+    "横浜",
+    "GIS"
+  ],
+  "language": "jpn",
+  "communities": [
+    {
+      "identifier": "drgis-archive"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://masumura-lab.jp/dr_gis/datasets/drgis-1923-great-kanto-eq-elementaryschool/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

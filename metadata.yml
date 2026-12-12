@@ -1,0 +1,72 @@
+# 災害復興GISデータアーカイブ データセットのメタデータ
+
+id: drgis-1923-great-kanto-eq-elementaryschool
+title:
+  ja: 関東大震災復興小学校（東京市・横浜市）
+  en: Reconstruction elementary schools after the 1923 Great Kanto Earthquake (Tokyo and Yokohama)
+description:
+  ja: |
+    関東大震災からの復興で建設された東京市・横浜市の復興小学校（鉄筋コンクリート造の校舎）の位置を示したポイントデータです。
+    震災による被害を免れた小学校や、土地区画整理事業の区域外の小学校でも同様の方法で校舎が建設され、改築小学校と呼ばれました。これらと、同時期に改築された東京市立の中学校・高等女学校・図書館、横浜市で大正八年埋地大火の後に建設された小学校も収録しています。
+    東京市146件（改築を含む）、横浜市32件を収録し、当時の校名・所在地・隣接する復興小公園と、独自に調査した現在の所在地・施設名・校舎の現状・利用状況を属性に持ちます。
+  en: |
+    Point locations of the reinforced-concrete "reconstruction schools" built in Tokyo City and Yokohama City after the 1923 Great Kanto Earthquake, with historical and present-day attributes.
+event: 1923-great-kanto-eq
+regions: [東京市, 横浜市]
+period: "1923-1931"
+version: 1.0.0
+release_date: "2026-12-12"     # TODO: 実際の初回リリース日
+concept_doi: null
+
+creators:
+  - family_name: 益邑
+    given_name: 明伸
+    affiliation: 東京都立大学
+  - family_name: 木村
+    given_name: さつ紀
+contributors: []
+
+license: CC-BY-4.0
+citation_text: 「災害復興GISデータアーカイブ」
+
+sources:
+  - text: 東京市 編『東京市教育施設復興図集』
+  - text: 横浜市建築局学校建設課・横浜市教育委員会施設課 編『昭和を生きぬいた学舎 横浜震災復興小学校の記録』
+  - text: 参考：小林正泰『関東大震災と「復興小学校」 学校建築にみる新教育思想』勁草書房
+method: |
+  東京市は『東京市教育施設復興図集』、横浜市は『昭和を生きぬいた学舎』をもとに学校の一覧を作成し、所在地にポイントを置いて属性を入力した（2023年4〜6月、益邑明伸・木村さつ紀）。
+  現在の施設名・校舎の現状（建物状況）・現在の利用は、区の資料やウェブサイト等による独自の調査にもとづく。
+  2026年の移行時に、GISソフトや作業用の列（OBJECTID・x・y・確認用・No・新_1）を除き、列名を英語にそろえた。出典の確認が済んでいない創立年・学級数・校地坪数・起工日・竣工日の列は、この版では収録していない。
+accuracy: |
+  ポイントは当時の住所または現在の施設の位置にもとづくもので、校地の範囲は表さない。
+crs: 6668
+
+files:
+  - id: schools
+    path: data/schools.geojson
+    title: 復興小学校・改築学校
+    geometry_type: Point
+
+attributes:
+  - {name: id, type: integer, description: 通し番号}
+  - {name: city, type: string, description: 自治体（"Tokyo" / "Yokohama"）}
+  - {name: ward_1923, type: string, description: 当時の区名（例："麹町"）}
+  - {name: ward_now, type: string, description: 現在の区名（例："千代田区"）}
+  - {name: name, type: string, description: 当時の校名}
+  - {name: name_old_form, type: string, description: 校名の旧字表記（新字と異なる場合のみ）}
+  - {name: school_type, type: string, description: 学校の種別（例："尋常小学校"、"尋常高等"、"中学校"）}
+  - {name: category, type: string, description: 区分。"復興小学校"、"改築小学校"（被害を免れた小学校や区画整理区域外の小学校で同様に建設されたもの）、"改築"（東京市立の中学校・高等女学校・図書館）、"大正八年埋地大火"（横浜市で大正8年の埋地大火の後に建設された小学校）}
+  - {name: former_name, type: string, description: 統合前の校名など（該当する場合のみ）}
+  - {name: address_1923, type: string, description: 当時の所在地}
+  - {name: smallpark, type: string, description: 隣接する復興小公園の名称（該当する場合のみ）}
+  - {name: address_now, type: string, description: 現在の所在地}
+  - {name: facility_now, type: string, description: 現在の施設名（現在の小学校名など）}
+  - {name: building_status, type: string, description: 当時の校舎の現状（"現存" / "取壊"。未確認は空欄。独自調査）}
+  - {name: use_now, type: string, description: 現在の利用（"学校" / "公共施設" / "史跡" / "民間施設" など。独自調査）}
+
+extra_assets: []
+related_maps:
+  - title: 地図と振り返る関東大震災100年
+    url: https://experience.arcgis.com/experience/b200443172c240b1b14bac79fb8e386b
+related_publications: []
+keywords: [関東大震災, 震災復興, 復興小学校, 学校, 東京, 横浜, GIS]

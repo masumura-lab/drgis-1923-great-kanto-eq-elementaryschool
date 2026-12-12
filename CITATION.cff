@@ -1,0 +1,29 @@
+# このファイルは metadata.yml から自動生成されます。直接編集しないでください。
+cff-version: 1.2.0
+message: このデータを利用する場合は、以下のとおり引用してください。
+type: dataset
+title: 関東大震災復興小学校（東京市・横浜市）
+abstract: '関東大震災からの復興で建設された東京市・横浜市の復興小学校（鉄筋コンクリート造の校舎）の位置を示したポイントデータです。
+
+  震災による被害を免れた小学校や、土地区画整理事業の区域外の小学校でも同様の方法で校舎が建設され、改築小学校と呼ばれました。これらと、同時期に改築された東京市立の中学校・高等女学校・図書館、横浜市で大正八年埋地大火の後に建設された小学校も収録しています。
+
+  東京市146件（改築を含む）、横浜市32件を収録し、当時の校名・所在地・隣接する復興小公園と、独自に調査した現在の所在地・施設名・校舎の現状・利用状況を属性に持ちます。'
+authors:
+- family-names: 益邑
+  given-names: 明伸
+  affiliation: 東京都立大学
+- family-names: 木村
+  given-names: さつ紀
+version: 1.0.0
+date-released: '2026-12-12'
+license: CC-BY-4.0
+keywords:
+- 関東大震災
+- 震災復興
+- 復興小学校
+- 学校
+- 東京
+- 横浜
+- GIS
+url: https://masumura-lab.jp/dr_gis/datasets/drgis-1923-great-kanto-eq-elementaryschool/
+repository-code: https://github.com/masumura-lab/drgis-1923-great-kanto-eq-elementaryschool
